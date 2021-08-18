@@ -1,8 +1,8 @@
 Until I update use this:
 
 Cookies = 1 Account
-Captcha = 1 Action
-Proxies = 1 "VPN" (lets just call it that)
+ Captcha = 1 Action
+ Proxies = 1 "VPN" (lets just call it that)
 
 As stated before a certain amount of actions can occur on a proxy before it is temporarily ratelimited for 10-30 minutes.
 
