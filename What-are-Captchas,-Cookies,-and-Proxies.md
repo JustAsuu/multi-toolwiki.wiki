@@ -7,6 +7,7 @@ Example: The cookie ".RBLXSECURE=" is used as a single password to get into your
 Example: Websites can be overloaded with traffic and be slown down or botted therefore captchas are used to tell the website "HEY IM NOT A ROBOT"!
 
 In-Depth: How does it do this? Well captchas are generated and sent to the website from a captcha producing service and there will be a funky AI generated image which only the website and the service can understand since **THEY CREATED IT**. That reason makes it extremely hard for external bots to finish a request without the captchas permission therefore preventing bots!
+
 Solution: People have used services like [2captcha](https://2captcha.com/) [Anti-Captcha](https://anti-captcha.com/) in their applications to send the images over for real people to solve for money.
 
 (Proxies get a bit complicated so lets explain an IP first)
